@@ -5,6 +5,6 @@ export function porcentajes(opciones) {
   return opciones.map((o) => ({ ...o, porcentaje: total ? Math.round((o.votos / total) * 100) : 0 }));
 }
 
-export function textoTotal(n) {
+export function textoTotal(n) { 
   return n === 1 ? "1 voto" : `${n} votos`;
 }
