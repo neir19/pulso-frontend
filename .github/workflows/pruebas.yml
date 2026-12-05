@@ -20,4 +20,4 @@ jobs:
         with:
           node-version: 22
       - name: Pruebas unitarias
-        run: npm  --test
+        run: npm  test
